@@ -48,3 +48,6 @@ These are semantic targets, not validated keyword search-volume data or a claim 
 | /contact | IAG Dubai global finance director contact | project budgets, group finance, internal audits, regional finance recruitment |
 
 Do not infer keyword volumes or search rankings; this is an editorial relevance map, not a measurement of demand.
+
+| /journal/global-finance-country-reporting | Informational | global finance country reporting | country CFO FM AM reporting, streamlined finance operations, internal audit, annual reports |
+| /journal/project-finance-budget-allocation | Informational | project finance capital cost and budget allocation | global budgets, capital estimation, financial governance, takeover processes |

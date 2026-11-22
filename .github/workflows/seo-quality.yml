@@ -1,7 +1,7 @@
 name: TU SEO Quality Gate
 on:
   push:
-    branches: [main, tu-editorial-font-refresh, clean-url-routing, profile-content-rework]
+    branches: [main, tu-editorial-font-refresh, clean-url-routing, profile-content-rework, global-finance-role]
   pull_request:
   workflow_dispatch:
 jobs:
@@ -19,8 +19,11 @@ jobs:
           node --check scripts/seo-config.cjs
           node --check scripts/seo-generate.cjs
           node --check scripts/seo-audit.cjs
+          node --check scripts/role-audit.cjs
           node --check assets/site.js
       - name: Check generated metadata and sitemap
         run: node scripts/seo-generate.cjs --check
       - name: Validate SEO and internal links
         run: node scripts/seo-audit.cjs
+      - name: Validate current role and global finance coverage
+        run: node scripts/role-audit.cjs

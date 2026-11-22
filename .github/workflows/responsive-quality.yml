@@ -1,7 +1,7 @@
 name: TU Responsive Quality Gate
 on:
   push:
-    branches: [main, responsive-qa-fix, tu-editorial-font-refresh, clean-url-routing, profile-content-rework]
+    branches: [main, responsive-qa-fix, tu-editorial-font-refresh, clean-url-routing, profile-content-rework, global-finance-role]
   pull_request:
   workflow_dispatch:
 jobs:
@@ -23,7 +23,7 @@ jobs:
         run: |
           node scripts/serve-clean.cjs > /tmp/tu-site.log 2>&1 &
           sleep 2
-      - name: Inspect ten pages across seventeen screen widths
+      - name: Inspect all finance pages across seventeen screen widths
         run: node scripts/responsive-check.cjs
       - name: Upload representative screenshots
         if: always()
