@@ -2,7 +2,7 @@
 'use strict';
 const BASE="https://damngoctu.com";
 const SITE_NAME='Dam Ngoc Tu';
-const EXECUTIVE_TITLE='Deputy Director – Investor Relations'; // Role confirmed by supplied 30 October 2026 professional profile.
+const EXECUTIVE_TITLE='Director (Finance)—Global'; // New appointment supplied by site commissioner, 22 November 2026.
 const ORGANIZATION_URL='https://www.invadeagro.com';
 const SOCIAL_IMAGE='/assets/og-image.svg'; // TODO: production-verified 1200x630 raster preview image.
 const PAGES=[
@@ -11,8 +11,8 @@ const PAGES=[
     "path": "/",
     "kind": "WebPage",
     "label": "Home",
-    "title": "Dam Ngoc Tu | IAG Investor Relations, Corporate Finance & M&A",
-    "description": "Dam Ngoc Tu is Deputy Director – Investor Relations at Invade Agro Global, supporting corporate finance, capital markets, Vietnam acquisition assessments and financial operations.",
+    "title": "Dam Ngoc Tu | Director (Finance)—Global, IAG Dubai HQ",
+    "description": "Dam Ngoc Tu is Director (Finance)—Global at Invade Agro Global, Dubai HQ. Discover his mandate over global financial operations, budgets, project capital and country finance teams.",
     "image": "architecture"
   },
   {
@@ -20,8 +20,8 @@ const PAGES=[
     "path": "/about",
     "kind": "ProfilePage",
     "label": "Profile",
-    "title": "Dam Ngoc Tu | Deputy Director – Investor Relations at IAG",
-    "description": "Professional profile of Dam Ngoc Tu: corporate finance, Vietnam M&A assessments, SSI Securities, Nam A Commercial Bank and nine ACCA Applied Knowledge and Skills examinations.",
+    "title": "Dam Ngoc Tu | Global Finance Director at IAG Dubai HQ",
+    "description": "Learn about Dam Ngoc Tu, Director (Finance)—Global at Invade Agro Global in Dubai, overseeing country finance reporting, internal audit, annual reports and operations.",
     "image": "architecture"
   },
   {
@@ -29,8 +29,8 @@ const PAGES=[
     "path": "/expertise",
     "kind": "WebPage",
     "label": "Investor Relations",
-    "title": "Corporate Finance, M&A & Investor Relations | Dam Ngoc Tu",
-    "description": "Dam Ngoc Tu's work at IAG includes investor relations, acquisition assessments, preliminary valuation, financial due diligence, capital markets and Vietnam financial operations.",
+    "title": "Global Finance Operations, Budgets & Project Capital | Dam Ngoc Tu",
+    "description": "Explore Dam Ngoc Tu's global finance responsibilities at IAG: country CFO/FM/AM reporting, takeover processes, project finance, budget allocation, audits and annual reports.",
     "image": "market"
   },
   {
@@ -38,8 +38,8 @@ const PAGES=[
     "path": "/insights",
     "kind": "CollectionPage",
     "label": "Perspectives",
-    "title": "Corporate Finance & Investor Relations Insights | Dam Ngoc Tu",
-    "description": "Original editorial perspectives on valuation, financial diligence, investor confidence, capital markets and agricultural finance, in the context of Tu's work with IAG.",
+    "title": "Global Finance & Capital Allocation Insights | Dam Ngoc Tu",
+    "description": "Editorial perspectives on global financial operations, project finance, cost modelling, budgeting, working capital, governance and capital allocation in agriculture.",
     "image": "data"
   },
   {
@@ -47,8 +47,8 @@ const PAGES=[
     "path": "/contact",
     "kind": "ContactPage",
     "label": "Contact",
-    "title": "Contact Dam Ngoc Tu | IAG Finance & Investor Relations",
-    "description": "Connect regarding IAG investor relations, corporate finance, capital markets, Vietnam acquisition assessments and professional corporate development enquiries.",
+    "title": "Contact Director (Finance)—Global | Dam Ngoc Tu, IAG",
+    "description": "Connect concerning IAG global financial operations, country finance reporting, project costs and budgets, international finance recruitment, capital partners and audit.",
     "image": "architecture"
   },
   {
@@ -56,8 +56,8 @@ const PAGES=[
     "path": "/privacy",
     "kind": "WebPage",
     "label": "Privacy",
-    "title": "Privacy Notice | Dam Ngoc Tu",
-    "description": "Learn how the Dam Ngoc Tu investor relations website handles enquiries, third-party services, disclosure and privacy questions.",
+    "title": "Privacy & Professional Enquiries | Dam Ngoc Tu",
+    "description": "Privacy information for professional enquiries concerning Dam Ngoc Tu's global finance role at Invade Agro Global Dubai headquarters.",
     "image": "architecture"
   }
 ,
@@ -141,7 +141,7 @@ const HERO_IMAGES={
 };
 function graphFor(page){
  const url=BASE+page.path,personId=BASE+'/#person',websiteId=BASE+'/#website',orgId=BASE+'/#invade-agro-global',pageId=url+'#webpage';
- const person={'@type':'Person','@id':personId,name:SITE_NAME,url:BASE+'/',jobTitle:EXECUTIVE_TITLE,worksFor:{'@id':orgId},alternateName:'Ngoc Tu Dam',workLocation:{'@type':'Place',name:'Vietnam'},knowsAbout:['Investor relations','Corporate finance','Mergers and acquisitions','Capital markets','Financial due diligence','Preliminary valuation','Vietnam corporate development','Treasury coordination','Financial reporting']};
+ const person={'@type':'Person','@id':personId,name:SITE_NAME,url:BASE+'/',jobTitle:EXECUTIVE_TITLE,worksFor:{'@id':orgId},alternateName:'Ngoc Tu Dam',workLocation:{'@type':'Place',name:'Dubai, United Arab Emirates'},knowsAbout:['Global financial operations','Country CFO/FM/AM reporting','Project finance','Capital requirements','Cost estimation','Operational budget allocation','Takeover processes','Finance process standardisation','Finance recruitment','Internal audits','Global annual reporting','Private equity','Family offices','Fund houses','Corporate finance']};
  const organization={'@type':'Organization','@id':orgId,name:'Invade Agro Global',url:ORGANIZATION_URL};
  const website={'@type':'WebSite','@id':websiteId,name:SITE_NAME,url:BASE+'/',inLanguage:'en',publisher:{'@id':personId}};
  const primary={'@type':page.kind,'@id':pageId,name:page.title,url,inLanguage:'en',description:page.description,isPartOf:{'@id':websiteId},about:{'@id':personId}};
@@ -187,12 +187,12 @@ function headFor(page){
  '<meta property="og:image:type" content="image/svg+xml">',
  '<meta property="og:image:width" content="1200">',
  '<meta property="og:image:height" content="630">',
- '<meta property="og:image:alt" content="Dam Ngoc Tu — Global Investor Relations, Invade Agro Global">',
+ '<meta property="og:image:alt" content="Dam Ngoc Tu — Director (Finance)—Global, Invade Agro Global, Dubai HQ">',
  '<meta name="twitter:card" content="summary_large_image">',
  '<meta name="twitter:title" content="'+title+'">',
  '<meta name="twitter:description" content="'+description+'">',
  '<meta name="twitter:image" content="'+og+'">',
- '<meta name="twitter:image:alt" content="Dam Ngoc Tu — Global Investor Relations">',
+ '<meta name="twitter:image:alt" content="Dam Ngoc Tu — Director (Finance)—Global, Dubai HQ">',
  '<link rel="preconnect" href="https://fonts.googleapis.com">',
  '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
  '<link rel="preconnect" href="https://images.unsplash.com">',
