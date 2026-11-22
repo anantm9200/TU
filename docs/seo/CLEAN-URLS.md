@@ -9,3 +9,7 @@ All 12 SEO canonicals, JSON-LD graph and breadcrumbs, OG URLs, llms.txt, interna
 For browser regression, scripts/serve-clean.cjs emulates Vercel routing locally, and Playwright visits all 12 extensionless routes across 17 viewport widths. At 375px it checks every .html legacy redirect and all non-root trailing slash redirects.
 
 Live redirect behavior must also be confirmed on Vercel after deployment. Existing external links are preserved through redirects, while search-engine reindexing depends on crawler timing. No visual design or form behavior was intentionally changed.
+
+
+### Canonical host alignment — 22 November 2026
+Vercel resolves `https://damngoctu.com/` with HTTP 308 to `https://www.damngoctu.com/` and the www host serves HTML. The preferred canonical host is now `https://www.damngoctu.com`; all 14 pages retain extensionless paths. XML sitemap, robots sitemap reference, structured-data IDs, OG tags and AI-readable page inventory use the serving hostname. Search-engine indexation remains to be verified from live webmaster tools.

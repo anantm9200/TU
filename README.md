@@ -59,3 +59,7 @@ Added two original, individually indexable articles on country CFO/FM/AM reporti
 
 ### Responsive CI runner compatibility (November 2026)
 Pinned Chromium/Playwright browser CI to ubuntu-24.04 after ubuntu-latest advanced to Ubuntu 26.04, which Playwright 1.56 does not yet support. This change affects CI infrastructure only, not the website.
+
+
+### Canonical hostname verified from Vercel routing — 22 November 2026
+The apex `damngoctu.com` currently responds with a permanent redirect to `www.damngoctu.com` in the Vercel project. Canonical URLs, Open Graph URLs, JSON-LD identifiers, sitemap, robots sitemap location and llms.txt now use `https://www.damngoctu.com`. A successful authenticated deployment fetch is not proof of public crawler indexation; verify independently in Search Console and Bing.

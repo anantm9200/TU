@@ -1,6 +1,6 @@
 /* Single source of truth for static SEO metadata. Domain is intended, NOT verified live. */
 'use strict';
-const BASE="https://damngoctu.com";
+const BASE="https://www.damngoctu.com";
 const SITE_NAME='Dam Ngoc Tu';
 const EXECUTIVE_TITLE='Director (Finance)—Global'; // New appointment supplied by site commissioner, 22 November 2026.
 const ORGANIZATION_URL='https://www.invadeagro.com';
