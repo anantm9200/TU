@@ -132,6 +132,30 @@ const PAGES=[
   "article": true,
   "articleTitle": "What makes agricultural intelligence credible to investors?",
   "category": "Capital Discipline"
+},
+{
+  "file": "journal/global-finance-country-reporting.html",
+  "path": "/journal/global-finance-country-reporting",
+  "kind": "WebPage",
+  "label": "Global Country Finance Reporting",
+  "title": "Global Finance Operations & Country Reporting | IAG Insights",
+  "description": "An editorial guide to country CFO/FM/AM reporting, global finance processes, audit readiness and consolidated financial oversight across international operations.",
+  "image": "data",
+  "article": true,
+  "articleTitle": "Building a global finance model across country operations",
+  "category": "Global Finance"
+},
+{
+  "file": "journal/project-finance-budget-allocation.html",
+  "path": "/journal/project-finance-budget-allocation",
+  "kind": "WebPage",
+  "label": "Project Finance and Budget Allocation",
+  "title": "Project Finance, Costs & Budget Allocation | Global Finance",
+  "description": "Understand capital cost estimation, project funding requirements, budget allocation, financial assumptions and accountability across multi-country business operations.",
+  "image": "data",
+  "article": true,
+  "articleTitle": "Project finance and the discipline of budget allocation",
+  "category": "Capital Discipline"
 }
 ];
 const HERO_IMAGES={

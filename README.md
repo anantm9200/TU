@@ -51,3 +51,7 @@ Executive details now follow the supplied Dam Ngoc Tu - Profile.pdf. Designation
 
 ## 22 November 2026 — new Global Finance Director mandate
 Tu's current title is **Director (Finance)—Global**, based at Invade Agro Global's **Dubai, UAE headquarters**. Current responsibilities include country CFO/FM/AM reporting, group finance operations, takeover processes and handovers, project finance and costs, budget allocations, streamlining finance operations, finance recruitment in Myanmar/Vietnam/Cambodia/Laos/Timor-Leste/PNG/French-speaking Sub-Saharan Africa, private equity/family office/fund house relationships, internal audits and global annual reports. Former Deputy Director – Investor Relations responsibilities and Vietnam experience remain contextual career background; previous title is no longer presented as current. Updated HTML, SEO, JSON-LD, llms.txt and contact email subjects. User-supplied mandate does not certify already completed operational outcomes.
+
+
+## Global finance editorial (22 November 2026)
+Added two original, individually indexable articles on country CFO/FM/AM reporting and project finance/budget allocations. Each has clean URLs, SEO metadata, article schema and related reading. Articles describe analytic frameworks and mandate responsibilities without claiming completed results.
