@@ -55,3 +55,7 @@ Tu's current title is **Director (Finance)—Global**, based at Invade Agro Glob
 
 ## Global finance editorial (22 November 2026)
 Added two original, individually indexable articles on country CFO/FM/AM reporting and project finance/budget allocations. Each has clean URLs, SEO metadata, article schema and related reading. Articles describe analytic frameworks and mandate responsibilities without claiming completed results.
+
+
+### Responsive CI runner compatibility (November 2026)
+Pinned Chromium/Playwright browser CI to ubuntu-24.04 after ubuntu-latest advanced to Ubuntu 26.04, which Playwright 1.56 does not yet support. This change affects CI infrastructure only, not the website.
