@@ -43,3 +43,7 @@ Do not infer indexation or AI citation from publication alone. Confirm live doma
 
 ## October 2026 editorial update
 Two new independently indexable long-form perspectives cover risk disclosure and agricultural intelligence due diligence. Both use original editorial framing, primary IAG business links and clear disclaimers. Page title/description, shared identity schema, BlogPosting node and sitemap generation are maintained from the existing SEO configuration. Avoid claiming verified personal transaction history, financial returns or AI search inclusion.
+
+
+## AIO / GEO role-entity update — 22 November 2026
+Person.jobTitle is Director (Finance)—Global, Person.workLocation is Dubai, UAE and knowsAbout includes group financial operations, project capital, budget allocation, CFO/FM/AM reporting, financial process streamlining, internal audits, global annual reporting, finance recruitment and capital-provider engagement. The Home, Profile, Expertise, Insights and Contact pages provide direct, answerable explanations of the same current role. Career details about Vietnam and investor relations are explicitly separated as earlier experience. The user-supplied reporting remit and recruitment locations are not presented as completed operational milestones. Entity consistency across the website and IAG corporate sources should be confirmed before external promotion. SEO/AIO/GEO markup does not guarantee ranking or AI citations.

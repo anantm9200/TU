@@ -36,3 +36,15 @@ These are semantic targets, not validated keyword search-volume data or a claim 
 
 | /journal/risk-disclosure-investor-confidence.html | Informational | agriculture risk disclosure and investor confidence | risk governance, seasonality, transparency | Investors and analysts |
 | /journal/agricultural-data-investor-diligence.html | Informational | agricultural intelligence investor due diligence | data reliability, technology adoption, unit economics | Investors and sector researchers |
+
+
+## Updated global finance search-intent map — 22 November 2026
+| Page | Core topic | Supporting search concepts |
+|---|---|---|
+| / | Dam Ngoc Tu Director Finance Global IAG Dubai | global financial operations, finance leadership, country finance reporting |
+| /about | Dam Ngoc Tu IAG Dubai executive profile | international finance leadership, Vietnam corporate finance background |
+| /expertise | global finance management IAG | CFO FM AM reporting, takeover finance integration, project finance, cost estimates, budget allocations, audits, annual reporting, capital providers |
+| /insights | global finance and capital allocation insights | country finance governance, project capital, group financial controls |
+| /contact | IAG Dubai global finance director contact | project budgets, group finance, internal audits, regional finance recruitment |
+
+Do not infer keyword volumes or search rankings; this is an editorial relevance map, not a measurement of demand.
